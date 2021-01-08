@@ -16,12 +16,15 @@
                  └─17944 /usr/bin/dockerd -H fd:// --containerd=/run/containerd/containerd.sock
    ```
 6. Docker command line reference: https://docs.docker.com/engine/reference/commandline/cli/
-7. List all installed Docker containers `pi@octopi:~ $ sudo docker container ls --all`
+7. List all installed Docker containers: `pi@octopi:~ $ sudo docker container ls --all`
    
    ```
    CONTAINER ID   IMAGE                 COMMAND        CREATED          STATUS                     PORTS     NAMES
    9a76ff637b20   portainer/portainer   "/portainer"   29 minutes ago   Exited (2) 8 minutes ago             portainer
    ``` 
+8. Stop one or more running containers: `pi@octopi:~ $ sudo docker container stop portainer`
+
+9. Start one or more stopped containers: `pi@octopi:~ $ sudo docker container start portainer`
 
 
 
