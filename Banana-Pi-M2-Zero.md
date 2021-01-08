@@ -23,18 +23,18 @@
 
 ## Setup WiFi client
 Use commands to setup WiFi client:
-ip link set wlan0 up
-iw dev wlan0 scan | grep SSID
-vim /etc/wpasupplicant/wpa_supplicant.conf
-´´´
-network={    
-ssid="ssid"    
-psk="password"    
-priority=1 
-}
-´´´
-wpa_supplicant -iwlan0 -c /etc/wpa_supplicant/wpa_supplicant.conf
-dhclient wlan0
+1. `ip link set wlan0 up`
+2. `iw dev wlan0 scan | grep SSID`
+3. `vim /etc/wpasupplicant/wpa_supplicant.conf`
+   ```
+   network={    
+     ssid="ssid"    
+     psk="password"    
+     priority=1 
+   }
+   ```
+4. wpa_supplicant -iwlan0 -c /etc/wpa_supplicant/wpa_supplicant.conf
+5. dhclient wlan0
 
 
 
