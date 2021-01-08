@@ -24,6 +24,9 @@
 
 ![](https://github.com/msandholz/Setting-up-PI-Systems/blob/main/images/Portainer_Login.png)
 
+4. Create new password
+5. ddd
+
 
 
 
