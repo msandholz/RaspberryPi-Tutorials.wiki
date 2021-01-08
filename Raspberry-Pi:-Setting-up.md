@@ -31,6 +31,19 @@
             key_mgmt=WPA-PSK
       }
       ```
+      
+      ```
+      #Datei wpa_supplicant.conf in der Boot-Partition (Raspbian Buster)
+      ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
+      update_config=1
+      country=DE
+
+      network={
+	      ssid="WiFi SSID"
+	      psk="WPA/WPA2 passphrase"
+	      key_mgmt=WPA-PSK
+      }
+      ```
 
 
 ## Step 4: Boot the Raspberry Pi from the micro SD card
