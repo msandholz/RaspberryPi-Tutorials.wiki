@@ -22,7 +22,7 @@
 2. Install Portainer with: `pi@octopi:~ $ sudo docker run -d -p 9000:9000 --restart always --name portainer -v portainer_data:/data -v /var/run/docker.sock:/var/run/docker.sock portainer/portainer`
 3. Access Portainer in browser: `http://<ip-adress>:9000`
 
-https://github.com/msandholz/Setting-up-PI-Systems/blob/main/images/Portainer_Login.png
+![](https://github.com/msandholz/Setting-up-PI-Systems/blob/main/images/Portainer_Login.png)
 
 
 
