@@ -15,7 +15,10 @@
 ## Operating System
 
 1. Download Image '2020-04-10-raspbian-jessie-ap6212-bpi-m2z-sd-emmc' and push it to SD-Card
-> OS-Images: https://drive.google.com/drive/folders/0B_YnvHgh2rwjNExjUmlRNXdVNUE
+> Available Linux distributions: http://wiki.banana-pi.org/Banana_Pi_BPI-M2_ZERO#Linux
+> OS-Images: https://drive.google.com/drive/folders/1uRE8BppgDjK2TXH5kUIJ1_YrbAAW3HKF
+
+
 
 2. 
 
