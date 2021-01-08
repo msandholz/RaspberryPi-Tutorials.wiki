@@ -2,7 +2,9 @@
 ## Hardware-Specification
 > The Banana Pi BPI-M2 Zero has the following Specification: http://wiki.banana-pi.org/Banana_Pi_BPI-M2_ZERO  
 
+> Getting Started: http://wiki.banana-pi.org/Getting_Started_with_M2_Zero
 
+> Testing BananaPi: https://haarer.github.io/linux/embedded/arm/allwinner/%22banana/pi/zero%22/2018/03/03/testing-banana-pi-m2-zero.html
 
 # Prepare Raspberry Pi
 ## Building a LAN Cable
@@ -20,7 +22,7 @@
 
 
 
-https://haarer.github.io/linux/embedded/arm/allwinner/%22banana/pi/zero%22/2018/03/03/testing-banana-pi-m2-zero.html
 
 
-http://wiki.banana-pi.org/Getting_Started_with_M2_Zero
+
+
