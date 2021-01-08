@@ -44,6 +44,6 @@
 
    ![](https://github.com/msandholz/Setting-up-PI-Systems/blob/main/images/Portainer_Home.png)
 
-
-
-
+6. Click on Container List
+  
+   ![](https://github.com/msandholz/Setting-up-PI-Systems/blob/main/images/Portainer_Container_List.png)
