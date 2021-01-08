@@ -1,7 +1,7 @@
 ## Step 1: Create bootable micro SD card with Raspbian image
 1. Download Zip-File on: [https://www.raspberrypi.org/downloads/raspbian/](https://www.raspberrypi.org/downloads/raspbian/)
 2. Flash file with **Etcher** to micro SD card
-![](https://github.com/msandholz/Tutorial-Raspberry-Pi/blob/master/etcher.png)
+   ![](https://github.com/msandholz/Setting-up-PI-Systems/blob/main/images/Etcher.png)
 
 ## Step 2: Enable ssh to allow remote login
 1. Create file called `ssh` in **boot** folder  - without file extension
