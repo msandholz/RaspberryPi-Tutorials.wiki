@@ -25,7 +25,9 @@
    ![](https://github.com/msandholz/Setting-up-PI-Systems/blob/main/images/Portainer_Login.png)
 
 4. Create new password
-5. ddd
+5. Click an Local and the on Connect-Button
+
+   ![](https://github.com/msandholz/Setting-up-PI-Systems/blob/main/images/Portainer_Local.png)
 
 
 
