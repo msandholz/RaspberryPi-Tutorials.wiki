@@ -18,6 +18,7 @@
 ### Step 1: Check IGMP-Version `cat /proc/sys/net/ipv4/conf/eth0/force_igmp_version`
 
 ### Step 2: Switch to IGMPv3 on `eth0` enter `echo "3" > /proc/sys/net/ipv4/conf/eth0/force_igmp_version`
+
     ```
     force_igmp_version - INTEGER
     0 - (default) No enforcement of a IGMP version, IGMPv1/v2 fallback allowed. 
@@ -32,6 +33,7 @@
     Considerations does not have clear description that we could ignore other version 
     messages completely as MLDv2 RFC3810. So make this value as default 0 is recommended.
     ```
+
 ### Step 3: To make the above settings permanent
 * edit file `/etc/sysctl.conf` 
 * add the following lines if not already present.
