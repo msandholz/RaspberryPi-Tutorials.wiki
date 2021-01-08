@@ -50,9 +50,11 @@
 
 7. Add new Container `hello world`
    * click on Add Container
-   * fill in Name and Docker.io image
+   * fill in Name `my-first-container` and Docker.io image `hello-world`
    * click on deploy the container
 
    ![](https://github.com/msandholz/Setting-up-PI-Systems/blob/main/images/Portainer_Create_Container.png)
 
-![](https://github.com/msandholz/Setting-up-PI-Systems/blob/main/images/Portainer_Container_List2.png)
+   ![](https://github.com/msandholz/Setting-up-PI-Systems/blob/main/images/Portainer_Container_List2.png)
+
+8. kjhjkh
