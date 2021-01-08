@@ -1,6 +1,4 @@
-# Raspberry PI Zero W
-
-## Prepare Raspberry Pi
+# Prepare Raspberry Pi
 1. Download "RASPBIAN STRETCH WITH DESKTOP", unzip File and push it to sd-card.
 2. On root directory on sd-card create empty "ssh"-file
 3. On root directory on sd-card create a file named "wpa_supplicant.conf" and put following in:
