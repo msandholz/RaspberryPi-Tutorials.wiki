@@ -17,6 +17,8 @@
 2. Select file '2020-04-23-raspbian-stretch-bpi-m2p-sd-emmc.img' and store it with 'belenaEtcher' to SD-Card
 ![](./images/Etcher.png)
 
+![](https://github.com/msandholz/BananaPI/blob/main/images/BPi_M2_Zero_LAN.png)
+
 ![](./images/Etcher.png)
 ![](./images/BPi_M2_Zero_LAN.png)
 
