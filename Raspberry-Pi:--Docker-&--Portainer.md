@@ -3,7 +3,8 @@
 2. Install Docker with: `pi@octopi:~ $ curl -sSL https://get.docker.com | sh`
 3. Enable Docker as service: `pi@octopi:~ $ sudo systemctl enable docker`
 4. Start Docker: `pi@octopi:~ $ sudo systemctl start docker`
-4. Request Docker status: `pi@octopi:~ $ sudo systemctl status docker`
+5. Request Docker status: `pi@octopi:~ $ sudo systemctl status docker`
+   
    ```
    ● docker.service - Docker Application Container Engine
        Loaded: loaded (/lib/systemd/system/docker.service; enabled; vendor preset: enabled)
@@ -14,6 +15,15 @@
          CGroup: /system.slice/docker.service
                  └─17944 /usr/bin/dockerd -H fd:// --containerd=/run/containerd/containerd.sock
    ```
+6. Docker command line reference: https://docs.docker.com/engine/reference/commandline/cli/
+7. List all installed Docker containers ´pi@octopi:~ $ sudo docker container ls --all´
+   
+   ´´´
+   CONTAINER ID   IMAGE                 COMMAND        CREATED          STATUS                     PORTS     NAMES
+   9a76ff637b20   portainer/portainer   "/portainer"   29 minutes ago   Exited (2) 8 minutes ago             portainer
+   ´´´ 
+
+
 
 # Install Portainer
 > Pre-requirements: Docker is installed!
