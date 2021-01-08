@@ -1,6 +1,6 @@
 # Install Docker
 1. Login with SSH
-2. Install Docker with `pi@octopi:~ $ curl -sSL https://get.docker.com | sh`
+2. Install Docker with: `pi@octopi:~ $ curl -sSL https://get.docker.com | sh`
 3. Enable Docker as service: `pi@octopi:~ $ sudo systemctl enable docker`
 4. Start Docker: `pi@octopi:~ $ sudo systemctl start docker`
 4. Request Docker status: `pi@octopi:~ $ sudo systemctl status docker`
@@ -14,3 +14,11 @@
          CGroup: /system.slice/docker.service
                  └─17944 /usr/bin/dockerd -H fd:// --containerd=/run/containerd/containerd.sock
    ```
+
+# Install Portainer
+> Pre-requirements: Docker is installed!
+
+1. Login with SSH
+2. Install Portainer with: `pi@octopi:~ $ sudo docker run -d -p 9000:9000 --restart always --name portainer -v portainer_data:/data -v /var/run/docker.sock:/var/run/docker.sock portainer/portainer`
+
+
