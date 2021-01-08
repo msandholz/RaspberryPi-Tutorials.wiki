@@ -56,5 +56,3 @@
    ![](https://github.com/msandholz/Setting-up-PI-Systems/blob/main/images/Portainer_Create_Container.png)
 
    ![](https://github.com/msandholz/Setting-up-PI-Systems/blob/main/images/Portainer_Container_List2.png)
-
-8. kjhjkh
