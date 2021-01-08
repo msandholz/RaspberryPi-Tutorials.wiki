@@ -11,15 +11,27 @@
 ## Step 3: Configure WLAN-Connectivity
 1. Create file called `wpa_supplicant.conf` in **boot** folder
 2. Open file with **notepad** and insert
-```
-    country=DE
-    ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
-    update_config=1
-    
-    network={
-        ssid="SSID"
-        psk="password"
-    }
-```
+      ```
+      # Datei wpa_supplicant.conf in der Boot-Partition (Raspbian Jessie)
+      network={
+            ssid="wlan-bezeichnung"
+            psk="passwort"
+            key_mgmt=WPA-PSK
+      }
+      ```
+
+      ```
+      #Datei wpa_supplicant.conf in der Boot-Partition (Raspbian Stretch)
+      country=DE  #omit if US
+      ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
+      update_config=1
+      network={
+            ssid="wlan-bezeichnung"
+            psk="passwort"
+            key_mgmt=WPA-PSK
+      }
+      ```
+
+
 ## Step 4: Boot the Raspberry Pi from the micro SD card
 
