@@ -110,5 +110,7 @@ IGMP Protokoll mitschneiden: `sudo tcpdump -i eth0 igmp`
 TCP Port 80 und 9100 mitschneiden: `tcpdump -i eth0 'tcp port 80 or tcp port 9100'`
 
 
+# TCP Dump
+Troubleshoot http traffic
 
-
+Use `curl -i http://Raspi4.fritz.box:5000/SEMP/description.xml`
