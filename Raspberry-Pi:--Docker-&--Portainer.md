@@ -32,23 +32,25 @@
 > Pre-requirements: Docker is installed!
 
 1. Login with SSH
-2. Install Portainer with: `pi@octopi:~ $ sudo docker run -d -p 9000:9000 --restart always --name portainer -v portainer_data:/data -v /var/run/docker.sock:/var/run/docker.sock portainer/portainer`
-3. Access Portainer in browser: `http://<ip-adress>:9000`
+2. Create volume with: `pi@octopi:~ $ sudo docker volume create portainer_data`
+3. Install Portainer with: `pi@octopi:~ $ sudo docker run -d -p 8000:8000 -p 9000:9000 --name=portainer --restart=always -v /var/run/docker.sock:/var/run/docker.sock -v portainer_data:/data portainer/portainer-ce
+
+4. Access Portainer in browser: `http://<ip-adress>:9000`
 
    ![](https://github.com/msandholz/Setting-up-PI-Systems/blob/main/images/Portainer_Login.png)
 
-4. Create new password
-5. Click on Local and hit the Connect-Button
+5. Create new password
+6. Click on Local and hit the Connect-Button
 
    ![](https://github.com/msandholz/Setting-up-PI-Systems/blob/main/images/Portainer_Local.png)
 
    ![](https://github.com/msandholz/Setting-up-PI-Systems/blob/main/images/Portainer_Home.png)
 
-6. Click on Container List
+7. Click on Container List
   
    ![](https://github.com/msandholz/Setting-up-PI-Systems/blob/main/images/Portainer_Container_List.png)
 
-7. Add new Container `hello world`
+8. Add new Container `hello world`
    * click on Add Container
    * fill in Name `my-first-container` and Docker.io image `hello-world`
    * click on deploy the container
@@ -57,7 +59,7 @@
 
    ![](https://github.com/msandholz/Setting-up-PI-Systems/blob/main/images/Portainer_Container_List2.png)
 
-8. Update Portainer 
+9. Update Portainer 
    * get latest version: `pi@octopi:~ $ sudo docker pull portainer/portainer`
    * stop portainer:     `pi@octopi:~ $ sudo docker stop portainer`
    * remove portainer:   `pi@octopi:~ $ sudo docker rm portainer`
