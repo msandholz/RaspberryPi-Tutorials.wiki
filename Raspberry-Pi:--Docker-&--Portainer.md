@@ -33,7 +33,7 @@
 
 1. Login with SSH
 2. Create volume with: `pi@octopi:~ $ sudo docker volume create portainer_data`
-3. Install Portainer with: `pi@octopi:~ $ sudo docker run -d -p 8000:8000 -p 9000:9000 --name=portainer --restart=always -v /var/run/docker.sock:/var/run/docker.sock -v portainer_data:/data portainer/portainer-ce
+3. Install Portainer with: `pi@octopi:~ $ sudo docker run -d -p 8000:8000 -p 9000:9000 --name=portainer --restart=always -v /var/run/docker.sock:/var/run/docker.sock -v portainer_data:/data portainer/portainer-ce`
 
 4. Access Portainer in browser: `http://<ip-adress>:9000`
 
