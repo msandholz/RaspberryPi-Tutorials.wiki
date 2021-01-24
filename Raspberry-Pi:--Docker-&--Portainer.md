@@ -63,5 +63,5 @@
    * get latest version: `pi@octopi:~ $ sudo docker pull portainer/portainer`
    * stop portainer:     `pi@octopi:~ $ sudo docker stop portainer`
    * remove portainer:   `pi@octopi:~ $ sudo docker rm portainer`
-   * run new version of portainer: `sudo docker run -d -p 8000:8000 -p 9000:9000 --name="Portainer" -v /var/run/docker.sock:/var/run/docker.sock -v portainer_data:/data portainer/portainer` 
+   * run new version of portainer: `sudo docker run -d -p 8000:8000 -p 9000:9000 --name Portainer --restart=always -v /var/run/docker.sock:/var/run/docker.sock -v portainer_data:/data portainer/portainer-ce:latest` 
 
