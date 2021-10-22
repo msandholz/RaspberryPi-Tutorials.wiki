@@ -1,6 +1,10 @@
 # Install Docker
 1. Login with SSH
-2. Install Docker with: `pi@octopi:~ $ curl -sSL https://get.docker.com | sh`
+2a. Download Docker with: `pi@octopi:~ $ curl -sSL https://get.docker.com`
+2b. Install Docker with: `pi@octopi:~ $ sh get-docker.sh`
+2c. Run Docker as non-Root user: `pi@octopi:~ $ sudo usermod -aG docker pi`
+2d. Check Group: `pi@octopi:~ $ groups pi`
+
 3. Enable Docker as service: `pi@octopi:~ $ sudo systemctl enable docker`
 4. Start Docker: `pi@octopi:~ $ sudo systemctl start docker`
 5. Request Docker status: `pi@octopi:~ $ sudo systemctl status docker`
