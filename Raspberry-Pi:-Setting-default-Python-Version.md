@@ -1,6 +1,17 @@
-* Check python: `pi@RasPi-Desktop:~/ $ python --version`
+* Check python2: 
+```
+pi@RasPi-Desktop:~/ $ python2 --version
+Python 2.7.16
+```
 
-* Check python3: `pi@RasPi-Desktop:~/ $ python3 --version`
+* Check python3: `pi@RasPi-Desktop:~/ $ python3 --version
+```
+pi@RasPi-Desktop:~/ $ python3 --version
+Python 3.7.3
+```
+
+* Set the default version of python
+
 
 ```
 pi@RasPi-Desktop:~/Desktop/Python/MQTT $ sudo update-alternatives --install /usr/bin/python python /usr/bin/python2.7 1
