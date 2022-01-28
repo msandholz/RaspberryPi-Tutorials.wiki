@@ -1,0 +1,3 @@
+
+
+`sudo nano /etc/dhcpcd.conf`
